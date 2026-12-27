@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import ThemeToggle from '../components/ThemeToggle.astro';
+import SocialIcon from '../components/SocialIcon.astro';
 import LinkPreview from '../components/LinkPreview.astro';
 import { SITE, NAV } from '../site.config';
 
@@ -80,8 +81,8 @@ const canonical = new URL(path, Astro.site);
       <div class="container footer-inner">
         <span>© {new Date().getFullYear()} {SITE.title}. All rights reserved.</span>
         <span class="footer-links">
-          {SITE.links.github && <a href={SITE.links.github}>GitHub</a>}
-          {SITE.links.instagram && <a href={SITE.links.instagram} rel="me noopener">Instagram</a>}
+          {SITE.links.github && <a href={SITE.links.github} aria-label="GitHub"><SocialIcon name="github" /><span class="label">GitHub</span></a>}
+          {SITE.links.instagram && <a href={SITE.links.instagram} rel="me noopener" aria-label="Instagram"><SocialIcon name="instagram" /><span class="label">Instagram</span></a>}
           {SITE.links.email && <a href={`mailto:${SITE.links.email}`}>Email</a>}
         </span>
       </div>
@@ -163,6 +164,16 @@ const canonical = new URL(path, Astro.site);
     padding-block: 20px;
   }
   .footer-links { display: flex; gap: 16px; white-space: nowrap; }
+  .footer-links a { display: inline-flex; align-items: center; }
+  .footer-links :global(.social-icon) { display: none; }
+  /* 좁은 화면: 글자 대신 아이콘 (이름은 aria-label로 읽힌다) */
+  @media (max-width: 560px) {
+    .footer-inner { flex-wrap: nowrap; font-size: 13px; column-gap: 8px; }
+    .footer-links { gap: 0; margin-right: -8px; }
+    .footer-links a { justify-content: center; width: 38px; height: 40px; }
+    .footer-links :global(.social-icon) { display: block; }
+    .footer-links .label { display: none; }
+  }
   .footer-links a { color: var(--muted); }
   .footer-links a:hover { color: var(--accent); }
 

@@ -16,6 +16,7 @@ const rendered = about ? await render(about) : undefined;
     </div>
     <div class="links">
       {SITE.links.github && <a class="btn ghost" href={SITE.links.github}>GitHub</a>}
+      {SITE.links.instagram && <a class="btn ghost" href={SITE.links.instagram} rel="me noopener">Instagram</a>}
       {SITE.links.email && <a class="btn ghost" href={`mailto:${SITE.links.email}`}>Email</a>}
     </div>
   </article>
