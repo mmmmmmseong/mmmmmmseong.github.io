@@ -2,6 +2,7 @@
 title: "문자 인코딩: UTF-8과 CP949"
 description: 한글이 깨지는 이유와 UTF-8·EUC-KR·CP949의 차이, 응답 인코딩 자동 감지
 tags: [앱, 웹]
+order: 1
 created: 2026-10-29
 updated: 2026-10-29
 ---

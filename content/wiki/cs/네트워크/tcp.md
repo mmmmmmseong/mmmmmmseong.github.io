@@ -2,6 +2,7 @@
 title: TCP
 description: 데이터를 빠짐없이, 순서대로 전달하는 전송 계층 프로토콜. 세그먼트 헤더, 3-way handshake와 순서 번호, 재전송, 흐름 제어와 혼잡 제어, 연결 종료와 TIME_WAIT, UDP·QUIC과의 비교
 tags: [cs, 웹]
+order: 3
 created: 2026-12-27
 updated: 2026-12-27
 ---

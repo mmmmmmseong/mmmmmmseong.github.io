@@ -2,6 +2,7 @@
 title: DNS
 description: 도메인 이름을 IP 주소로 바꾸는 DNS의 계층 구조와 조회 과정, 레코드 종류, 캐시와 TTL, 암호화(DoH)와 보안 문제
 tags: [cs, 웹]
+order: 4
 created: 2026-11-16
 updated: 2026-11-16
 ---

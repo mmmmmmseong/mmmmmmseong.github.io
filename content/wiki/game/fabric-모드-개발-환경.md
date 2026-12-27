@@ -2,6 +2,7 @@
 title: Fabric 모드 개발 환경
 description: Minecraft Fabric 모드를 만들기 위한 JDK·Gradle·Loom 설정과 자주 쓰는 Gradle 작업
 tags: [게임, 도구]
+order: 3
 created: 2026-10-29
 updated: 2026-10-29
 ---

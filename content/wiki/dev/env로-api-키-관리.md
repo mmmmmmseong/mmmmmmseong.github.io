@@ -2,6 +2,7 @@
 title: .env로 API 키 관리하기
 description: API 키·비밀값을 코드와 저장소에서 분리하는 .env 사용법과 실수했을 때 대처
 tags: [도구, 보안]
+order: 2
 created: 2026-10-29
 updated: 2026-10-29
 ---

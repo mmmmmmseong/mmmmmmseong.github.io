@@ -2,6 +2,7 @@
 title: OSI 7계층
 description: 네트워크 통신을 일곱 단계로 나눠 설명하는 OSI 모델의 계층별 역할, 캡슐화, TCP/IP 4계층과의 비교, 계층별 장비와 공격
 tags: [cs, 웹]
+order: 1
 created: 2026-11-11
 updated: 2026-12-27
 ---

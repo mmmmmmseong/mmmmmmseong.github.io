@@ -2,6 +2,7 @@
 title: VPN
 description: 공용 인터넷 위에 암호화된 터널을 만들어 사설망처럼 쓰는 VPN의 원리. 터널링, 가상 네트워크 장치, 프로토콜 비교, 지켜주는 것과 못 지켜주는 것
 tags: [cs, 보안]
+order: 6
 created: 2026-11-16
 updated: 2026-11-16
 ---

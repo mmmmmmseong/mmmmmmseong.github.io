@@ -2,6 +2,7 @@
 title: HTTP와 HTTPS
 description: 요청·응답 구조, 메서드, 상태 코드, 헤더, 버전별 차이, 그리고 TLS로 암호화하는 HTTPS의 동작과 인증서, 지켜주는 것과 못 지켜주는 것
 tags: [cs, 웹]
+order: 5
 created: 2026-11-11
 updated: 2026-12-27
 ---

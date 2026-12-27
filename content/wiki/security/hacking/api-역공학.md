@@ -2,6 +2,7 @@
 title: 웹 서비스 API 역공학
 description: 공개 문서가 없는 서비스의 요청과 응답을 분석해서 데이터 구조를 알아내는 방법
 tags: [앱, 웹, 보안]
+order: 2
 created: 2026-10-29
 updated: 2026-11-20
 ---

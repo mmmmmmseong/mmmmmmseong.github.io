@@ -1,7 +1,8 @@
 ---
 title: IP 주소와 NAT
 description: IP 주소의 구조와 서브넷, 공인 IP와 사설 IP의 차이, 루프백(localhost)과 포트, 공유기가 주소를 바꿔 주는 NAT와 포트 포워딩, IPv6
-tags: [cs]
+tags: [cs, 웹]
+order: 2
 created: 2026-11-16
 updated: 2026-12-27
 ---
