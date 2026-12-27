@@ -6,6 +6,7 @@ export const SITE = {
   intro: 'mmmmmmseong',
   links: {
     github: 'https://github.com/mmmmmmseong',
+    instagram: 'https://www.instagram.com/x1n.s_g/',
     email: '', // 예: 'me@example.com' (비워두면 표시하지 않음)
   },
 };
