@@ -292,7 +292,7 @@ openssl req -x509 -newkey rsa:2048 -nodes -keyout key.pem -out cert.pem \
 
 - 이때는 아직 암호 키를 맞추기 **전**이라, SNI는 **평문**으로 나간다. [[wireshark]]로 ClientHello를 열면 `server_name`에 도메인이 그대로 보인다.
 - 그래서 같은 네트워크의 관찰자나 통신사는 내용은 몰라도 **어느 사이트에 접속했는지**는 안다. 일부 나라에서 사이트를 차단할 때도 이 값을 본다.
-- **ECH**(Encrypted Client Hello)는 ClientHello의 중요한 부분을 서버의 공개키로 암호화해 SNI를 숨긴다. 그 공개키는 [[dns]]로 미리 받아 온다. 최신 크롬·파이어폭스와 일부 CDN이 지원하지만, 서버와 DNS가 모두 준비되어야 해서 아직 모든 사이트에서 쓰이지는 않는다.
+- **ECH**(Encrypted Client Hello)는 ClientHello의 중요한 부분을 서버의 공개키로 암호화해 SNI를 숨긴다. 그 공개키는 [[dns]]로 미리 받아 온다. 2026년 3월 RFC 9849로 표준이 됐다. 크롬은 117 버전(2023년)부터, 파이어폭스는 119 버전부터 기본으로 켜져 있고 Cloudflare 같은 CDN이 지원한다. 하지만 서버와 DNS가 모두 준비되어야 해서 아직 모든 사이트에서 쓰이지는 않는다.
 - 도메인을 숨겨도 **크기와 횟수**는 남는다. → [[트래픽-분석과-부채널]]
 
 세 번째의 예가 2026년 니케 PC 런처 사건이다. 런처는 공식 CDN에서 HTTPS로 스크립트를 받았지만, CDN에 올라간 파일 자체가 바뀌어 있었다. 통신은 안전했어도 받은 내용이 악성이었다.
@@ -335,5 +335,6 @@ openssl req -x509 -newkey rsa:2048 -nodes -keyout key.pem -out cert.pem \
 - [[캐싱과-캐시]]: `Cache-Control`과 304 응답
 - [[dns]]: HTTP 요청 전에 도메인을 IP로 바꾸는 과정
 - [[대칭키와-공개키-암호]]: HTTPS가 쓰는 암호의 기본
+- [[tcp]]: HTTPS 아래에서 연결을 맺고 데이터를 나르는 프로토콜
 - [[wireshark]]: HTTP와 HTTPS 패킷을 직접 잡아 보기
 - [[트래픽-분석과-부채널]]: 암호화해도 크기와 횟수로 드러나는 것

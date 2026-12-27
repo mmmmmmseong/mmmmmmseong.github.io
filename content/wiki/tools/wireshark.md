@@ -10,7 +10,7 @@ updated: 2026-12-27
 
 ## Wireshark란
 
-**Wireshark**는 컴퓨터가 주고받는 **패킷을 잡아서(캡처) 한 줄씩 보여주는** 무료 도구다. 패킷마다 [[osi-7계층|계층별]]로 IP 주소, 포트, 프로토콜, 내용을 펼쳐 볼 수 있다.
+**Wireshark**는 컴퓨터가 주고받는 **패킷을 잡아서(캡처) 한 줄씩 보여주는** 무료 도구다. 패킷마다 [[osi-7계층|계층별]]로 IP 주소, [[tcp]] 포트와 순서 번호, 프로토콜, 내용을 펼쳐 볼 수 있다.
 
 | 이럴 때 쓴다 | 예 |
 | --- | --- |
@@ -36,13 +36,13 @@ updated: 2026-12-27
 | 인터페이스 | 잡히는 통신 |
 | --- | --- |
 | Wi-Fi, 이더넷 | 이 컴퓨터가 바깥(인터넷)과 주고받는 통신 |
-| **루프백** (Npcap Loopback Adapter, Adapter for loopback traffic capture) | `localhost`(`127.0.0.1`)끼리의 통신. 내가 띄운 서버와 내 브라우저 |
+| **루프백** (Adapter for loopback traffic capture) | `localhost`(`127.0.0.1`)끼리의 통신. 내가 띄운 서버와 내 브라우저 |
 
 ### 내 컴퓨터 안의 통신 잡기
 
 내 컴퓨터에서 서버를 띄우고 브라우저로 `localhost`에 접속하면, 패킷은 네트워크 카드로 나가지 않고 **운영체제 안에서만** 돈다. 그래서 Wi-Fi 인터페이스로는 잡히지 않고 **루프백 인터페이스**를 골라야 한다. → [[ip-주소와-nat#루프백과-localhost]]
 
-- 윈도우: Npcap을 설치할 때 **루프백 캡처 지원** 옵션을 켠다. 버전에 따라 이름이 "Npcap Loopback Adapter" 또는 "Adapter for loopback traffic capture"로 나온다.
+- 윈도우: Npcap을 설치할 때 **루프백 캡처 지원** 옵션을 켠다. 지금은 인터페이스 목록에 "Adapter for loopback traffic capture"로 나온다. 옛 Npcap(0.9983 이전)은 "Npcap Loopback Adapter"라는 가상 어댑터를 따로 설치했는데, 그 이름이 아직 남아 있는 설명도 많다.
 - 리눅스: `lo` 인터페이스를 고른다.
 
 ## 화면 읽기
@@ -130,4 +130,5 @@ updated: 2026-12-27
 - [[http와-https]]: Wireshark로 확인하는 HTTP 요청 구조와 TLS 연결 과정
 - [[트래픽-분석과-부채널]]: 암호를 풀지 않고 크기와 횟수로 알아내는 것
 - [[osi-7계층]]: 패킷 상세 칸의 계층 구조
+- [[tcp]]: TCP 필터(SYN, 재전송, RST)와 헤더 읽기
 - [[크롬-개발자-도구]]: 브라우저 안에서 HTTP 요청 보기
