@@ -30,7 +30,7 @@ const descOf = (s: SubDoc) => ('description' in s.doc.data ? s.doc.data.descript
             <a class="sub-link" href={urlOf(s.doc)}>
               이 문서만 따로 보기 →
             </a>
-            <div class="prose" set:html={s.html} />
+            <div class="prose copyable" set:html={s.html} />
           </div>
         </details>
       ))}

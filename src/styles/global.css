@@ -226,3 +226,7 @@ a.tag:hover { text-decoration: none; filter: brightness(0.96); }
 
 /* 폰에서 링크·버튼을 누를 때 번쩍이는 파란 네모를 없앤다 (눌림 표시는 각 요소의 색 변화가 대신한다) */
 html { -webkit-tap-highlight-color: transparent; }
+
+/* 복사: 사이트 전체는 선택을 막고, 위키·프로젝트 문서 본문과 입력 칸만 허용 */
+body { -webkit-user-select: none; user-select: none; }
+.copyable, .copyable *, input, textarea, [contenteditable="true"] { -webkit-user-select: text; user-select: text; }
